@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them using the metadata below."
+type: dataset
+title: "The Evolution of EEG Simulation: A Data-Driven Scoping Review of Computational Paradigms"
+authors:
+  - family-names: "Shen"
+    given-names: "Yiming"
+    affiliation: "University of Massachusetts Boston"
+    orcid: "https://orcid.org/0009-0004-6282-3755"
+  - family-names: "Chu"
+    given-names: "Xinmin"
+    affiliation: "University of Massachusetts Boston"
+  - family-names: "Degras-Valabregue"
+    given-names: "David"
+    affiliation: "University of Massachusetts Boston"
+    orcid: "https://orcid.org/0000-0002-7221-584X"
+repository-code: "https://github.com/Yiming-S/eeg-simulation-review"
+keywords:
+  - EEG
+  - EEG simulation
+  - scoping review
